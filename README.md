@@ -42,7 +42,81 @@ The final date includes five viewing sessions following the conversion of UTC ti
 - 📊 **Power BI** – Data modelling, DAX measures and visualisation.
 - 🐙 **GitHub** – Version control and project documentation.
 
-## 🔄 5. Data Preparation and Transformation
+## 🔬 5. Project Methodology
+
+The project followed an end-to-end data analytics methodology, covering the complete journey from business understanding and raw-data investigation to analytical modelling, business insights and executive reporting.
+
+### 📋 5.1 Project Initiation & Business Understanding
+- 🎯 Reviewed the business case and defined project objectives.
+- 💡 Identified key business questions.
+- 📅 Established project scope, deliverables and timeline.
+
+### 🗄️ 5.2 Data Understanding & Ingestion
+- 📂 Identified source datasets and relevant tables.
+- ⚙️ Ingested datasets into Databricks.
+- 🔍 Explored table structures, column names, data types and record counts.
+
+### 🔎 5.3 Data Quality Assessment
+- ⚠️ Investigated missing, blank and placeholder demographic values.
+- 🔁 Examined duplicate records and repeated viewing sessions.
+- 🆔 Compared viewer identifiers (`UserID0` and `userid4`).
+- ⏱️ Investigated zero-duration and unusually long viewing sessions.
+- ✅ Validated record counts, dimension key uniqueness and referential integrity.
+
+### 🧹 5.4 Data Cleaning & Transformation
+
+Data preparation and transformation were performed using Databricks SQL.
+
+**👥 Viewer Profile Processing**
+- Standardised gender values.
+- Handled zero and missing age values.
+- Created an age review flag.
+- Cleaned province values.
+- Retained other profile attributes.
+
+**📺 Viewership Data Processing**
+- Standardised channel names.
+- Converted UTC timestamps to South African Standard Time (SAST).
+- Extracted viewing dates and viewing hours.
+- Converted viewing duration into seconds.
+- Retained viewer identifiers for consistency validation.
+
+### ⭐ 5.5 Data Modelling – Star Schema
+- 🏗️ Prepared fact and dimension views.
+- 🔗 Established one-to-many relationships.
+- ✅ Validated dimension keys and referential integrity.
+
+### 🧮 5.6 Power BI Analytical Modelling
+- 📥 Imported prepared analytical tables.
+- 🔗 Established model relationships.
+- 📐 Developed DAX measures and calculated columns.
+- 🎛️ Configured interactive slicers and filters.
+
+### 📊 5.7 Dashboard Development
+Developed four interactive Power BI report pages:
+- Executive Overview.
+- Viewing Trends.
+- Viewer Insights.
+- Audience & Channel Preferences.
+
+### 💡 5.8 Business Analysis & Recommendations
+- 🔍 Analysed audience demographics and viewing behaviour.
+- 🏆 Evaluated channel performance.
+- 📅 Identified viewing patterns and trends.
+- 📣 Developed business recommendations.
+
+### 🎤 5.9 Executive Presentation & Reporting
+- 📑 Prepared project documentation and the Data Quality Report.
+- 📊 Communicated key performance indicators and analytical findings.
+- 💡 Presented business insights and recommendations.
+
+### 🚀 5.10 Project Documentation & Portfolio Publishing
+- 🗺️ Documented project architecture and data processing workflows.
+- 💻 Organised SQL scripts and technical documentation.
+- 📸 Published approved data model and dashboard screenshots.
+- 🐙 Organised project deliverables on GitHub.
+
+## 🔄 6. Data Preparation and Transformation
 
 The preparation process included:
 
@@ -56,7 +130,7 @@ The preparation process included:
 8. Preparation of fact and dimension tables.
 9. Final data-quality validation.
 
-## ⭐ 6. Data Modelling
+## ⭐ 7. Data Modelling
 
 A star schema was developed with FACT_VIEWERSHIP at its centre, connected to three dimension tables:
 
@@ -66,7 +140,7 @@ A star schema was developed with FACT_VIEWERSHIP at its centre, connected to thr
 
 The Power BI model uses one-to-many relationships and single-direction filtering.
 
-## 📈 7. Executive Overview and Key Performance Indicators
+## 📈 8. Executive Overview and Key Performance Indicators
 
 | KPI | Result |
 |---|---:|
@@ -76,20 +150,20 @@ The Power BI model uses one-to-many relationships and single-direction filtering
 | 📊 Average Session Duration | 9.14 minutes |
 | 📡 Total Channels | 19 |
 
-## 📅 8. Viewing Trends and Patterns
+## 📅 9. Viewing Trends and Patterns
 
 - Friday recorded the highest viewing activity, with 1,675 sessions (16.75%).
 - Monday recorded the lowest viewing activity, with 957 sessions (9.57%).
 - March recorded the highest monthly viewing activity, with 4,816 sessions.
 - April represents only one day of recorded activity and should not be compared with complete months.
 
-## 👥 9. Viewer Demographics and Audience Insights
+## 👥 10. Viewer Demographics and Audience Insights
 
 The largest recorded age group was 25–34, with 1,779 unique viewers.
 
 The demographic analysis also identified missing and potentially unusual age values. These were considered when interpreting audience insights.
 
-## 📡 10. Channel Performance
+## 📡 11. Channel Performance
 
 The three leading channels were:
 
@@ -101,7 +175,7 @@ The three leading channels were:
 
 Together, these channels accounted for 41.77% of all recorded viewing sessions.
 
-## 🔍 11. Data Quality and Validation
+## 🔍 12. Data Quality and Validation
 
 Final validation confirmed:
 
@@ -119,9 +193,9 @@ Additional observations:
 
 These observations were documented rather than removed from the original records.
 
-See the `01_Project_Documentation` folder for the detailed Data Quality Report.
+See the Project Documentation folder for the detailed Data Quality Report.
 
-## 💡 12. Business Value and Recommendations
+## 💡 13. Business Value and Recommendations
 
 The findings can support BrightTV in:
 
@@ -131,7 +205,56 @@ The findings can support BrightTV in:
 - Supporting evidence-based programming decisions.
 - Investigating unusual viewing durations and demographic data completeness.
 
-## 🏁 13. Project Conclusion
+## 📁 14. GitHub Repository Structure
+
+The repository is organised into dedicated folders to provide a clear view of the project lifecycle, technical implementation and analytical deliverables.
+
+| Folder | Contents |
+|---|---|
+| 📋 [Project Planning](./Project%20Planning/) | Gantt Chart and Miro data processing workflow. |
+| 📄 [Project Documentation](./Project%20Documentation/) | Original case study, Data Quality Report and Project Methodology. |
+| 💻 [Databricks SQL Scripts](./Databricks%20SQL%20Scripts/) | Data inspection, quality checks, transformations and final validation scripts. |
+| 📊 [Project Presentation](./Project%20Presentation/) | Data model, Power BI dashboard screenshots and executive presentation. |
+
+### 💻 Databricks SQL Scripts
+
+Explore the SQL scripts:
+
+- [01 – Data Inspection](./Databricks%20SQL%20Scripts/01_Data_Inspection.sql)
+- [02 – Data Quality Checks](./Databricks%20SQL%20Scripts/02_Data_Quality_Checks.sql)
+- [03 – Data Transformation](./Databricks%20SQL%20Scripts/03_Data_Transformation.sql)
+- [04 – Final Data Quality Validation](./Databricks%20SQL%20Scripts/04_Final_Data_Quality_Validation.sql)
+
+### ⭐ Data Modelling
+
+[View Power BI Star Schema](./Project%20Presentation/Data%20Modelling/BrightTV_PowerBI_Star_Schema.png)
+
+### 📈 Power BI Dashboards
+
+Explore the four analytical report pages:
+
+- [01 – Executive Overview](./Project%20Presentation/Power%20BI%20Dashboards/01_Executive_Overview.png)
+- [02 – Viewing Trends](./Project%20Presentation/Power%20BI%20Dashboards/02_Viewing_Trends.png)
+- [03 – Viewer Insights](./Project%20Presentation/Power%20BI%20Dashboards/03_Viewer_Insights.png)
+- [04 – Audience & Channel Preferences](./Project%20Presentation/Power%20BI%20Dashboards/04_Audience_and_Channel_Preferences.png)
+
+### 🎤 Executive Presentation
+
+- [Executive Presentation – PDF](./Project%20Presentation/BrightTV_Executive_Presentation.pdf)
+- [Executive Presentation – PowerPoint](./Project%20Presentation/BrightTV_Viewership_Analytics_and_Audience_Insights.pptx)
+
+### 📑 Project Documentation
+
+- [Original BrightTV Case Study](./Project%20Documentation/BrightTV_Case_Study.pdf)
+- [Data Quality Report](./Project%20Documentation/BrightTV_Data_Quality_Report.pdf)
+- [Project Methodology](./Project%20Documentation/BrightTV%20Project%20Methodology.pdf)
+
+### 📅 Project Planning
+
+- [Data Processing & Transformation Flowchart](./Project%20Planning/BrightTV_Data_Processing_Transformation_Flowchart.pdf)
+- [Project Gantt Chart – Excel](./Project%20Planning/BrightTV_Project_Gantt_Chart.xlsx)
+
+## 🏁 15. Project Conclusion
 
 This project demonstrates an end-to-end data analytics workflow, from source-data inspection and SQL transformation to dimensional modelling, validation and Power BI reporting.
 
@@ -141,4 +264,4 @@ It highlights the importance of data quality, structured analytical modelling an
 
 **📺 Project:** BrightTV Viewership Analytics  
 **👩‍💻 Role:** Junior Data Analyst  
-**🛠️ Technologies:** Databricks SQL | Power BI | SQL | GitHub
+**🛠️ Technologies:** Databricks SQL | Power BI | GitHub
