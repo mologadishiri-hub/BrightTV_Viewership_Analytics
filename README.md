@@ -229,8 +229,7 @@ The repository is organised into dedicated folders to provide a clear view of th
 | 📄 [Project Documentation](./Project%20Documentation/) | Original case study, Data Quality Report and Project Methodology. |
 | 💻 [Databricks SQL Scripts](./Databricks%20SQL%20Scripts/) | Data inspection, quality checks, transformations and final validation scripts. |
 | 📊 [Project Presentation](./Project%20Presentation/) | Data model, Power BI dashboard screenshots and executive presentation. |
-
-### 💻 Databricks SQL Scripts
+| 📈 [Excel Public Dashboard – View PDF](./Project%20Presentation/BrightTV_Executive_Dashboard_Public.pdf) | Excel dashboard exported as a PDF, presenting key viewership KPIs and audience insights. |
 
 Explore the SQL scripts:
 
