@@ -38,9 +38,23 @@ The final date includes five viewing sessions following the conversion of UTC ti
 
 ## 🛠️ 4. Tools and Technologies
 
-- 🧱 **Databricks SQL** – Data processing, SQL queries and transformation.
-- 📊 **Power BI** – Data modelling, DAX measures and visualisation.
-- 🐙 **GitHub** – Version control and project documentation.
+The BrightTV Viewership Analytics project used a combination of data engineering, business intelligence and analytical reporting tools to transform raw viewing data into meaningful business insights.
+
+| Technology | Purpose and Application |
+|---|---|
+| 🧱 **Databricks SQL** | Data ingestion, source-data exploration, data quality assessment, cleaning, transformation and preparation of analytical fact and dimension tables. |
+| 📊 **Power BI** | Star schema modelling, relationship management, DAX measures, interactive dashboards and audience performance analysis. |
+| 📗 **Microsoft Excel** | PivotTables, PivotCharts, analytical summaries, KPI reporting and development of a public-facing executive dashboard. |
+| 🐙 **GitHub** | Version control, project documentation, SQL script management and publication of approved portfolio deliverables. |
+
+### Technology Workflow
+
+1. **Databricks SQL:** Prepared and transformed the source datasets into structured analytical tables.
+2. **Power BI:** Developed the analytical data model, calculated measures and interactive reporting dashboards.
+3. **Microsoft Excel:** Performed additional analysis using PivotTables and PivotCharts and developed an aggregated executive dashboard.
+4. **GitHub:** Organised and published the project's technical documentation, analytical outputs and approved presentation materials.
+
+Together, these technologies supported an end-to-end analytics workflow, from raw-data preparation to business reporting and portfolio presentation.
 
 ## 🔬 5. Project Methodology
 
