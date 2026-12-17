@@ -240,21 +240,33 @@ Explore the SQL scripts:
 
 ### ⭐ Data Modelling
 
-[View Power BI Star Schema](./Project%20Presentation/Data%20Modelling/BrightTV_PowerBI_Star_Schema.png)
+View the Power BI Star Schema:
 
-### 📈 Power BI Dashboards
+![BrightTV Power BI Star Schema](./Project%20Presentation/Data%20Modelling/BrightTV_PowerBI_Star_Schema.png)
 
-Explore the four analytical report pages:
+### 📊 Power BI Dashboards
 
-- [01 – Executive Overview](./Project%20Presentation/Power%20BI%20Dashboards/01_Executive_Overview.png)
-- [02 – Viewing Trends](./Project%20Presentation/Power%20BI%20Dashboards/02_Viewing_Trends.png)
-- [03 – Viewer Insights](./Project%20Presentation/Power%20BI%20Dashboards/03_Viewer_Insights.png)
-- [04 – Audience & Channel Preferences](./Project%20Presentation/Power%20BI%20Dashboards/04_Audience_and_Channel_Preferences.png)
+Explore the four updated Power BI dashboard pages:
+
+### 1. Executive Overview
+![Executive Overview](./Project%20Presentation/Power%20BI_Dashboard/01_Executive%20Overview%20.png)
+
+### 2. Viewing Trends
+![Viewing Trends](./Project%20Presentation/Power%20BI_Dashboard/02_Viewing%20Trends.png)
+
+### 3. Viewer Insights
+![Viewer Insights](./Project%20Presentation/Power%20BI_Dashboard/03_Viewer%20Insights.png)
+
+### 4. Audience & Channel Preferences
+![Audience and Channel Preferences](./Project%20Presentation/Power%20BI_Dashboard/04_Audience%20%26%20Channel%20Preferences.png)
 
 ### 🎤 Executive Presentation
 
-- [Executive Presentation – PDF](./Project%20Presentation/BrightTV_Executive_Presentation.pdf)
-- [Executive Presentation – PowerPoint](./Project%20Presentation/BrightTV_Viewership_Analytics_and_Audience_Insights.pptx)
+- [View Executive Presentation (PDF)](./Project%20Presentation/BrightTV_Executive_Presentation.pdf)
+- [View Executive Presentation (PowerPoint)](./Project%20Presentation/BrightTV_Viewership_Analytics_and_Audience_Insights.pptx)
+
+- [View Public Executive Dashboard (PDF)](./Project%20Presentation/BrightTV_Executive_Dashboard_Public.pdf)
+
 
 ### 📑 Project Documentation
 
