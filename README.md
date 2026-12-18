@@ -47,6 +47,8 @@ The BrightTV Viewership Analytics project used a combination of data engineering
 | 📊 **Power BI** | Star schema modelling, relationship management, DAX measures, interactive dashboards and audience performance analysis. |
 | 📗 **Microsoft Excel** | PivotTables, PivotCharts, analytical summaries, KPI reporting and development of a public-facing executive dashboard. |
 | 🐙 **GitHub** | Version control, project documentation, SQL script management and publication of approved portfolio deliverables. |
+| 📊 **Looker Studio** |Interactive dashboard development and data visualisation. |
+| 📗 **Google Sheets** | Prepared and organised aggregated datasets for Looker Studio reporting. |
 
 
 ### Technology Workflow
@@ -118,18 +120,33 @@ Developed a four-page interactive dashboard covering:
 The dashboard translates prepared analytical datasets into executive-level KPIs, audience insights and channel performance comparisons.
 [📊 View BrightTV Databricks AI/BI Dashboard (PDF)](./Project%20Presentation/Databricks%20Dashboard/BrightTV_Viewership_Analytics_Dashboard_DB.pdf)
 
-### 💡 5.8 Business Analysis & Recommendations
+### 📊 5.8 Looker Studio Dashboard
+
+Developed an interactive dashboard using aggregated analytical datasets to present:
+
+- Executive-level viewing KPIs.
+- Viewer demographic distribution.
+- Viewing activity by day of week and hour.
+- Weekday versus weekend viewing patterns.
+- Channel performance comparisons.
+- Average and median viewing duration by channel.
+
+The dashboard provides an additional business intelligence reporting perspective, complementing the Power BI and Databricks AI/BI dashboards.
+
+[📊 View BrightTV Looker Studio Dashboard (PDF)](./Project%20Presentation/Looker%20Studio%20Dashboard/BrightTV_Viewership_Analytics_LS_Dashboard.pdf)
+
+### 💡 5.9 Business Analysis & Recommendations
 - 🔍 Analysed audience demographics and viewing behaviour.
 - 🏆 Evaluated channel performance.
 - 📅 Identified viewing patterns and trends.
 - 📣 Developed business recommendations.
 
-### 🎤 5.9 Executive Presentation & Reporting
+### 🎤 5.10 Executive Presentation & Reporting
 - 📑 Prepared project documentation and the Data Quality Report.
 - 📊 Communicated key performance indicators and analytical findings.
 - 💡 Presented business insights and recommendations.
 
-### 🚀 5.10 Project Documentation & Portfolio Publishing
+### 🚀 5.11 Project Documentation & Portfolio Publishing
 - 🗺️ Documented project architecture and data processing workflows.
 - 💻 Organised SQL scripts and technical documentation.
 - 📸 Published approved data model and dashboard screenshots.
@@ -264,6 +281,12 @@ Explore the four updated Power BI dashboard pages:
 
 ### 4. Audience & Channel Preferences
 ![Audience and Channel Preferences](./Project%20Presentation/Power%20BI_Dashboard/04_Audience%20%26%20Channel%20Preferences.png)
+
+### 📊 Looker Studio Dashboard
+
+- Developed an interactive dashboard using Google Sheets as the data source.
+- Presented audience demographics, viewing trends, channel performance and viewing duration.
+- [View BrightTV Looker Studio Dashboard (PDF)](./Project%20Presentation/Looker%20Studio%20Dashboard/BrightTV_Viewership_Analytics_LS_Dashboard.pdf)
 
 ### 🎤 Executive Presentation
 
