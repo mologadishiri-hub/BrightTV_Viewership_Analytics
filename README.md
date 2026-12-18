@@ -43,10 +43,11 @@ The BrightTV Viewership Analytics project used a combination of data engineering
 | Technology | Purpose and Application |
 |---|---|
 | 🧱 **Databricks SQL** | Data ingestion, source-data exploration, data quality assessment, cleaning, transformation and preparation of analytical fact and dimension tables. |
+| 🧱 **Databricks AI/BI Dashboards** | Development of interactive analytical dashboards, KPI reporting, viewer demographics, viewing behaviour and channel performance analysis. |
 | 📊 **Power BI** | Star schema modelling, relationship management, DAX measures, interactive dashboards and audience performance analysis. |
 | 📗 **Microsoft Excel** | PivotTables, PivotCharts, analytical summaries, KPI reporting and development of a public-facing executive dashboard. |
 | 🐙 **GitHub** | Version control, project documentation, SQL script management and publication of approved portfolio deliverables. |
-| 🧱 **Databricks AI/BI Dashboards** | Development of interactive analytical dashboards, KPI reporting, viewer demographics, viewing behaviour and channel performance analysis. |
+
 
 ### Technology Workflow
 
