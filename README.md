@@ -116,6 +116,7 @@ Developed a four-page interactive dashboard covering:
 - Channel Performance.
 
 The dashboard translates prepared analytical datasets into executive-level KPIs, audience insights and channel performance comparisons.
+[📊 View BrightTV Databricks AI/BI Dashboard (PDF)](./Project%20Presentation/Databricks%20Dashboard/BrightTV_Viewership_Analytics_Dashboard_DB.pdf)
 
 ### 💡 5.8 Business Analysis & Recommendations
 - 🔍 Analysed audience demographics and viewing behaviour.
